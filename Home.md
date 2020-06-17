@@ -10,3 +10,5 @@ Welcome to the dafny wiki!
 
 - [ ] Usage Count over File Boundaries
 - [ ] Rename over File Boundaries
+
+- [ ] Release Build in GitHub
