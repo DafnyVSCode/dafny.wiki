@@ -15,3 +15,12 @@ Welcome to the dafny wiki!
 - [ ] Rename over File Boundaries
 
 - [ ] Release Build in GitHub
+
+### Improvement Ideas
+- [ ] Use better Argument Parsing (currently done Manually)
+
+
+### Performance
+
+- [ ] Various Iterations
+  - [ ] Improve Incremental File Update Position Calculation
